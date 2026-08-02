@@ -1,0 +1,18 @@
+# Raw dataset — 439 MB, download from Kaggle (see README)
+instagram_usage_lifestyle.csv
+*.csv.zip
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Excel lock files
+~$*
